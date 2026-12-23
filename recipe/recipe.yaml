@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: emmet-core
-  version: "0.88.4"
+  version: "0.88.5"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: e17acd8b127b1ff26045a1030b7bf8ecb114e39901a46cc110831ff227f63b2d
+  sha256: dbabb68ecf4fbff6e1c8529586185545f2bae182bd6fa6392eabd33a2cb7c24b
 
 build:
   number: 0
@@ -29,7 +29,7 @@ requirements:
     - blake3
     - pymatgen-io-validation >=0.1.1
     - monty >=2024.2.2
-    - pybtex >=0.24,<1.dev0
+    - pybtex ~=0.24
     - pydantic >=2.12
     - pydantic-settings >=2.0
     - pymatgen
